@@ -1,0 +1,564 @@
+/* Admin Dashboard Styles */
+.admin-dashboard {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+  }
+  
+  /* Header Styles */
+  .admin-header {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .header-info h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+  }
+  
+  .header-info p {
+    opacity: 0.8;
+    font-size: 1.1rem;
+  }
+  
+  .btn-logout {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-logout:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+  
+  /* Navigation Styles */
+  .admin-nav {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 0 2rem;
+    display: flex;
+    gap: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .nav-tab {
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+  }
+  
+  .nav-tab:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.1);
+  }
+  
+  .nav-tab.active {
+    color: white;
+    border-bottom-color: #4299e1;
+    background: rgba(255, 255, 255, 0.1);
+  }
+  
+  /* Main Content */
+  .admin-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+  
+  .tab-content {
+    animation: fadeIn 0.3s ease-in;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Stats Grid */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .stat-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .stat-icon {
+    font-size: 2.5rem;
+    opacity: 0.8;
+  }
+  
+  .stat-info h3 {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .stat-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+  }
+  
+  .stat-growth {
+    color: #48bb78;
+    font-size: 0.9rem;
+  }
+  
+  .stat-detail {
+    opacity: 0.7;
+    font-size: 0.9rem;
+  }
+  
+  /* Overview Actions */
+  .overview-actions {
+    margin-top: 2rem;
+  }
+  
+  .action-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .action-card h3 {
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+  }
+  
+  .action-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  
+  /* Button Styles */
+  .btn-primary {
+    background: #4299e1;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-primary:hover {
+    background: #3182ce;
+    transform: translateY(-2px);
+  }
+  
+  .btn-secondary {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+  
+  .btn-outline {
+    background: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-outline:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+  
+  /* Pricing Section */
+  .pricing-section {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .pricing-section h2 {
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+  }
+  
+  .pricing-config {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .config-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    padding: 1.5rem;
+  }
+  
+  .config-card h3 {
+    margin-bottom: 1.5rem;
+    color: #4299e1;
+  }
+  
+  .price-inputs {
+    display: grid;
+    gap: 1rem;
+  }
+  
+  .price-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .price-group label {
+    font-weight: 600;
+    opacity: 0.9;
+  }
+  
+  .price-group input {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 0.5rem;
+    border-radius: 5px;
+    width: 120px;
+    text-align: right;
+  }
+  
+  .seasonal-controls p {
+    margin-bottom: 1rem;
+    opacity: 0.8;
+  }
+  
+  .multiplier-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+  }
+  
+  /* Current Rates */
+  .current-rates {
+    margin-top: 2rem;
+  }
+  
+  .current-rates h3 {
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+  }
+  
+  .rates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+  
+  .rate-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .rate-card h4 {
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+  }
+  
+  .rate-price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #48bb78;
+    margin: 0.5rem 0;
+  }
+  
+  .status {
+    padding: 0.25rem 0.75rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+  
+  .status.available {
+    background: #48bb78;
+    color: white;
+  }
+  
+  .status.occupied {
+    background: #ed8936;
+    color: white;
+  }
+  
+  .status.maintenance {
+    background: #e53e3e;
+    color: white;
+  }
+  
+  /* Occupancy Section */
+  .occupancy-section {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .occupancy-stats {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+  }
+  
+  .occupancy-card h3,
+  .insights-card h3 {
+    margin-bottom: 1.5rem;
+    color: #4299e1;
+  }
+  
+  .occupancy-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .month {
+    min-width: 80px;
+    font-weight: 600;
+  }
+  
+  .occupancy-bar {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.1);
+    height: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .occupancy-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4299e1, #48bb78);
+    border-radius: 10px;
+    transition: width 0.5s ease;
+  }
+  
+  .occupancy-percent {
+    min-width: 40px;
+    text-align: right;
+    font-weight: 600;
+  }
+  
+  .revenue {
+    min-width: 100px;
+    text-align: right;
+    color: #48bb78;
+    font-weight: 600;
+  }
+  
+  /* Insights */
+  .insights-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .insight-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    border-left: 4px solid #4299e1;
+  }
+  
+  /* Financial Section */
+  .financial-section {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .financial-cards {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+  }
+  
+  .financial-card h3 {
+    margin-bottom: 1.5rem;
+    color: #4299e1;
+  }
+  
+  .revenue-chart {
+    display: flex;
+    align-items: end;
+    gap: 1rem;
+    height: 200px;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+  }
+  
+  .revenue-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 1;
+  }
+  
+  .revenue-bar {
+    height: 150px;
+    width: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    display: flex;
+    align-items: end;
+    position: relative;
+  }
+  
+  .revenue-fill {
+    width: 100%;
+    border-radius: 5px;
+    transition: height 0.5s ease;
+  }
+  
+  .financial-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  /* System Section */
+  .system-section {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .system-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .system-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    padding: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .system-card h3 {
+    margin-bottom: 1.5rem;
+    color: #4299e1;
+  }
+  
+  .system-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .admin-header {
+      padding: 1rem;
+    }
+    
+    .header-content {
+      flex-direction: column;
+      gap: 1rem;
+      text-align: center;
+    }
+    
+    .admin-nav {
+      padding: 0 1rem;
+      overflow-x: auto;
+    }
+    
+    .admin-content {
+      padding: 1rem;
+    }
+    
+    .stats-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .pricing-config {
+      grid-template-columns: 1fr;
+    }
+    
+    .occupancy-stats {
+      grid-template-columns: 1fr;
+    }
+    
+    .financial-cards {
+      grid-template-columns: 1fr;
+    }
+    
+    .action-buttons {
+      flex-direction: column;
+    }
+    
+    .price-group {
+      flex-direction: column;
+      gap: 0.5rem;
+      align-items: flex-start;
+    }
+    
+    .occupancy-item {
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+  }
